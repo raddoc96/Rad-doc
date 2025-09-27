@@ -1,0 +1,8 @@
+{
+  "name": "Radiology Live stream dictation",
+  "description": "",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}
